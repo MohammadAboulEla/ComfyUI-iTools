@@ -7,7 +7,8 @@ dependencies = [
     "Pillow",
     "numpy",
     "torch",
-    "pyyaml"
+    "pyyaml",
+    "khatt"
 ]
 
 [project.optional-dependencies]
